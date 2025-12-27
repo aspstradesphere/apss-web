@@ -1,0 +1,172 @@
+
+---Downloaded files---
+The import files for: Organium were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://apsstradesphere.com
+Data file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-content-import-file_2025-09-17__11-56-16.xml
+Widget file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-widgets-import-file_2025-09-17__11-56-16.json
+Customizer file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-customizer-import-file_2025-09-17__11-56-16.dat
+Redux files:
+not defined!
+
+---ocdi/before_content_import---
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---ocdi/before_widgets_import---
+
+
+---Importing widgets---
+Page Sidebar : 
+
+Search - No Title - Imported
+Categories - Categories - Imported
+Image - No Title - Imported
+
+Blog Sidebar : 
+
+Search - No Title - Imported
+Categories - Categories - Imported
+Featured Posts (Organium Theme) - Recent Posts - Imported
+Archives - Archive - Imported
+Tag Cloud - Tags - Imported
+
+Recipes Sidebar : 
+
+Search - No Title - Imported
+Recipes Categories (Organium Theme) - Categories - Imported
+Recent Recipes (Organium Theme) - Recent Recipes - Imported
+Image - Healthy and Tasty - Imported
+
+Side Panel Sidebar : 
+
+Contacts Widget (Organium Theme) - No Title - Imported
+Gallery - No Title - Imported
+Contacts Widget (Organium Theme) - Contact Us - Imported
+Contacts Widget (Organium Theme) - Follow Us - Imported
+
+Footer Sidebar (Style 1) : 
+
+Custom HTML - Get Exclusive Access &amp; 10%&nbsp;Off - Imported
+
+Footer Sidebar (Style 2) : 
+
+Contacts Widget (Organium Theme) - No Title - Imported
+Navigation Menu - Main Pages - Imported
+Custom HTML - Get Exclusive Access &amp; 10% Off - Imported
+
+Footer Sidebar (Style 3) : 
+
+Contacts Widget (Organium Theme) - No Title - Imported
+Contacts Widget (Organium Theme) - Office 1 - Imported
+Contacts Widget (Organium Theme) - Office 2 - Imported
+Text - Payments Methods - Imported
+
+Footer Sidebar (Style 4) : 
+
+Contacts Widget (Organium Theme) - No Title - Imported
+Contacts Widget (Organium Theme) - Contact Us - Imported
+Text - Payments Methods - Imported
+
+Footer Sidebar (Style 5) : 
+
+Contacts Widget (Organium Theme) - No Title - Imported
+Navigation Menu - Main Pages - Imported
+Navigation Menu - Customer Service - Imported
+Contacts Widget (Organium Theme) - Follow Us - Imported
+
+Sidebar WooCommerce : 
+
+Product Search - No Title - Imported
+Product Categories - Categories - Imported
+Filter Products by Price - Filter by Price - Imported
+Products list - Products - Imported
+Image - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

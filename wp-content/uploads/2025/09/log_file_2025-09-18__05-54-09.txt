@@ -1,0 +1,914 @@
+
+---Downloaded files---
+The import files for: Organium were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://apsstradesphere.com
+Data file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-content-import-file_2025-09-18__05-54-09.xml
+Widget file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-widgets-import-file_2025-09-18__05-54-09.json
+Customizer file = /home/u861894779/domains/apsstradesphere.com/public_html/wp-content/uploads/2025/09/demo-customizer-import-file_2025-09-18__05-54-09.dat
+Redux files:
+not defined!
+
+---ocdi/before_content_import---
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
+
+------
+New AJAX call!
+[WARNING] Failed to import pa_min-weight 250 kg
+[WARNING] Failed to import pa_min-weight 300 kg
+[WARNING] Failed to import pa_country-of-origin Agro farm
+[WARNING] Failed to import product_tag Beef
+[WARNING] Failed to import product_tag Book
+[WARNING] Failed to import product_cat Books
+[WARNING] Failed to import product_tag Chicken
+[WARNING] Failed to import product_tag Drink
+[WARNING] Failed to import product_cat Drinks
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_tag Food
+[WARNING] Failed to import product_tag Fowl
+[WARNING] Failed to import product_cat Fruits
+[WARNING] Failed to import product_tag Fruits
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_tag Health
+[WARNING] Failed to import pa_check Healthy
+[WARNING] Failed to import product_cat Meat
+[WARNING] Failed to import product_tag Meat
+[WARNING] Failed to import pa_check No
+[WARNING] Failed to import pa_quality Ordinary
+[WARNING] Failed to import pa_quality Organic
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import pa_country-of-origin Pakistan
+[WARNING] Failed to import product_tag Pork
+[WARNING] Failed to import product_tag Program
+[WARNING] Failed to import product_cat Programs
+[WARNING] Failed to import product_cat Promo
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_cat Shop Demo
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Spice
+[WARNING] Failed to import product_tag Spice
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_tag Vegan
+[WARNING] Failed to import product_cat Vegan Products
+[WARNING] Failed to import product_cat Vegetables
+[WARNING] Failed to import product_tag Vegetables
+
